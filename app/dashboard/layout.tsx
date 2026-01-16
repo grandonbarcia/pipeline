@@ -14,9 +14,7 @@ export default async function DashboardLayout({
   return (
     <div className="min-h-screen flex flex-col md:flex-row">
       <DashboardNav />
-      <main className="flex-1 p-4 md:p-8 bg-slate-50 dark:bg-slate-950">
-        {children}
-      </main>
+      <main className="flex-1 p-4 md:p-8 bg-background">{children}</main>
     </div>
   );
 }
